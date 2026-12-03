@@ -1,0 +1,29 @@
+{
+  "id": "halfadder",
+  "design": "halfadder",
+  "periods_ps": {
+    "BC": 80,
+    "TC": 95,
+    "WC": 145
+  },
+  "setup_uncertainty_ps": 0,
+  "hold_uncertainty_ps": 55,
+  "top_module": "halfadder",
+  "input_def": "input.def",
+  "input_verilog": "input.v",
+  "mcmm": "mcmm.tcl",
+  "sdc_dir": "sdc",
+  "platform": "../../platform/asap7",
+  "geometry": "geometry.json",
+  "units": {
+    "time": "ps",
+    "length": "um",
+    "area": "um^2"
+  },
+  "mode": "functional",
+  "corners": [
+    "BC",
+    "TC",
+    "WC"
+  ]
+}

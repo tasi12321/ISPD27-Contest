@@ -1,0 +1,11 @@
+{
+  "id": "halfadder",
+  "design": "halfadder",
+  "periods_ps": {
+    "BC": 80,
+    "TC": 95,
+    "WC": 145
+  },
+  "setup_uncertainty_ps": 0,
+  "hold_uncertainty_ps": 55
+}
