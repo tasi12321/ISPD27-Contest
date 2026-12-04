@@ -10,3 +10,5 @@ benchmarks/*/*/scan/input.v
 !benchmarks/aes/input.v
 !benchmarks/jpeg/input.def
 !benchmarks/jpeg/input.v
+# Local experiment outputs
+runs/
