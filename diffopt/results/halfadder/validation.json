@@ -1,0 +1,16 @@
+{
+  "combinations": 36,
+  "selected": "OR2x2_R_s0__XNOR2x2_L_s0",
+  "actual_rank": 1,
+  "best_predicted": "OR2x2_R_s0__XNOR2x2_L_s0",
+  "best_actual": "OR2x2_R_s0__XNOR2x2_L_s0",
+  "spearman": 0.9812097812097812,
+  "wns_mae_ps": {
+    "setup": 0.03303275812918679,
+    "hold": 0.0
+  },
+  "wns_max_error_ps": {
+    "setup": 0.17316822422065314,
+    "hold": 0.0
+  }
+}

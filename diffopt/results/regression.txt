@@ -1,0 +1,36 @@
+test_accumulated_gradient (diffopt.test_diffopt.AdamSizing) ... ok
+test_electrical_gradients (diffopt.test_diffopt.AdamSizing) ... ok
+test_hold_gap_after_sizing (diffopt.test_diffopt.AdamSizing) ... ok
+test_mixed_buffer_widths (diffopt.test_diffopt.AdamSizing) ... ok
+test_position_bounds_and_site_alignment (diffopt.test_diffopt.AdamSizing) ... ok
+test_projection_and_normalized_penalty (diffopt.test_diffopt.AdamSizing) ... ok
+test_slew_repair_checks_all_alternatives (diffopt.test_diffopt.AdamSizing) ... ok
+test_aes_export (diffopt.test_diffopt.Graph) ... ok
+test_discrete_solution (diffopt.test_diffopt.Halfadder) ... ok
+test_logit_gradients (diffopt.test_diffopt.Halfadder) ... ok
+test_opensta_reference (diffopt.test_diffopt.Halfadder) ... ok
+test_endpoint_calibration (diffopt.test_diffopt.JpegTiming) ... ok
+test_jpeg_routed_model (diffopt.test_diffopt.JpegTiming) ... ok
+test_aes_compact_sta (diffopt.test_diffopt.Multilevel) ... ok
+test_aes_timing (diffopt.test_diffopt.Multilevel) ... ok
+test_segmented_extrema (diffopt.test_diffopt.Multilevel) ... ok
+test_fused_cell_lookup (diffopt.test_diffopt.PrecisionTests) ... ok
+test_synchronous_macro_boundary (diffopt.test_diffopt.PrecisionTests) ... ok
+test_elmore_shared_branch (diffopt.test_diffopt.Primitives) ... ok
+test_lut_interpolate_and_extrapolate (diffopt.test_diffopt.Primitives) ... ok
+test_cross_rows (diffopt.test_diffopt.RowMovement) ... ok
+test_density (diffopt.test_diffopt.RowMovement) ... ok
+test_fixed_obstacle (diffopt.test_diffopt.RowMovement) ... ok
+test_move_source_timing (diffopt.test_diffopt.RowMovement) ... ok
+test_movement_gradient (diffopt.test_diffopt.RowMovement) ... ok
+test_pack (diffopt.test_diffopt.RowMovement) ... ok
+test_aes_forest (diffopt.test_diffopt.SteinerBranches) ... ok
+test_fused_branch_gradients (diffopt.test_diffopt.SteinerBranches)
+Unaligned batches, shared parent gradients and extrapolated LUT values. ... ok
+test_hanan_and_nested_rewiring (diffopt.test_diffopt.SteinerBranches) ... ok
+test_tree_writer (diffopt.test_diffopt.SteinerBranches) ... ok
+
+----------------------------------------------------------------------
+Ran 30 tests in 83.827s
+
+OK

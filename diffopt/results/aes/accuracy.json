@@ -1,0 +1,896 @@
+{
+  "BC": {
+    "max": {
+      "endpoints": 691,
+      "mae_ps": 2.611955831162328,
+      "maximum_ps": 19.48252333334304,
+      "worst_endpoint": "sa22_sr[7]$_DFF_P_/D",
+      "opensta_ps": [
+        -198.6508735285497,
+        -32351.961165577588
+      ],
+      "predicted_ps": [
+        -197.20704464490152,
+        -32524.22279793644
+      ],
+      "levels": [
+        {
+          "level": 0,
+          "transitions": 1124,
+          "arrival_mae_ps": 0.08395500499638196,
+          "slew_mae_ps": 1.809907778258118
+        },
+        {
+          "level": 1,
+          "transitions": 1770,
+          "arrival_mae_ps": 0.3151516327966923,
+          "slew_mae_ps": 0.4070498961803455
+        },
+        {
+          "level": 2,
+          "transitions": 964,
+          "arrival_mae_ps": 0.5427794591843822,
+          "slew_mae_ps": 0.30766350094010525
+        },
+        {
+          "level": 3,
+          "transitions": 896,
+          "arrival_mae_ps": 1.4967813264218688,
+          "slew_mae_ps": 0.7790616294448738
+        },
+        {
+          "level": 4,
+          "transitions": 954,
+          "arrival_mae_ps": 2.3267329327791413,
+          "slew_mae_ps": 0.7794072210798555
+        },
+        {
+          "level": 5,
+          "transitions": 964,
+          "arrival_mae_ps": 2.8991545899665403,
+          "slew_mae_ps": 1.1126677293825726
+        },
+        {
+          "level": 6,
+          "transitions": 796,
+          "arrival_mae_ps": 3.0993626898111653,
+          "slew_mae_ps": 2.8412487385558864
+        },
+        {
+          "level": 7,
+          "transitions": 952,
+          "arrival_mae_ps": 4.2163095517702835,
+          "slew_mae_ps": 3.561569946881464
+        },
+        {
+          "level": 8,
+          "transitions": 1770,
+          "arrival_mae_ps": 4.211005746230528,
+          "slew_mae_ps": 1.5778185546191588
+        },
+        {
+          "level": 9,
+          "transitions": 2626,
+          "arrival_mae_ps": 3.185794734878662,
+          "slew_mae_ps": 1.0592544088270162
+        },
+        {
+          "level": 10,
+          "transitions": 3506,
+          "arrival_mae_ps": 2.9612151770062787,
+          "slew_mae_ps": 0.792381759284311
+        },
+        {
+          "level": 11,
+          "transitions": 3966,
+          "arrival_mae_ps": 3.146095116354216,
+          "slew_mae_ps": 0.6083658381677091
+        },
+        {
+          "level": 12,
+          "transitions": 3564,
+          "arrival_mae_ps": 3.5514236015287857,
+          "slew_mae_ps": 0.5280955701058179
+        },
+        {
+          "level": 13,
+          "transitions": 2802,
+          "arrival_mae_ps": 3.752318242028265,
+          "slew_mae_ps": 0.5315851025237827
+        },
+        {
+          "level": 14,
+          "transitions": 1926,
+          "arrival_mae_ps": 4.008028961866783,
+          "slew_mae_ps": 0.5434841443478959
+        },
+        {
+          "level": 15,
+          "transitions": 1198,
+          "arrival_mae_ps": 4.1705898392001455,
+          "slew_mae_ps": 0.5420165678827553
+        },
+        {
+          "level": 16,
+          "transitions": 706,
+          "arrival_mae_ps": 4.407354358321027,
+          "slew_mae_ps": 0.4643237001396939
+        },
+        {
+          "level": 17,
+          "transitions": 380,
+          "arrival_mae_ps": 4.500166508554937,
+          "slew_mae_ps": 0.5205546048955564
+        },
+        {
+          "level": 18,
+          "transitions": 170,
+          "arrival_mae_ps": 3.842792081444672,
+          "slew_mae_ps": 0.32003421260331566
+        },
+        {
+          "level": 19,
+          "transitions": 52,
+          "arrival_mae_ps": 4.3893156935523585,
+          "slew_mae_ps": 0.2488208275938716
+        },
+        {
+          "level": 20,
+          "transitions": 6,
+          "arrival_mae_ps": 8.870607908296043,
+          "slew_mae_ps": 1.1026878287446165
+        }
+      ],
+      "gradient": {
+        "logit": 4345,
+        "analytical": 11.754814985413304,
+        "numerical": 11.754814968298888,
+        "nonzero_logits": 66330
+      }
+    },
+    "min": {
+      "endpoints": 691,
+      "mae_ps": 0.32494096349580837,
+      "maximum_ps": 5.417455781352231,
+      "worst_endpoint": "ld_r$_DFF_P_/D",
+      "opensta_ps": [
+        -18.568105386584932,
+        -1379.7463310760704
+      ],
+      "predicted_ps": [
+        -18.688379169203962,
+        -1434.4741471175812
+      ],
+      "levels": [
+        {
+          "level": 0,
+          "transitions": 1124,
+          "arrival_mae_ps": 0.0820382140124698,
+          "slew_mae_ps": 1.5802733343313442
+        },
+        {
+          "level": 1,
+          "transitions": 1770,
+          "arrival_mae_ps": 0.19923910970818542,
+          "slew_mae_ps": 0.33574181500022643
+        },
+        {
+          "level": 2,
+          "transitions": 964,
+          "arrival_mae_ps": 0.2233920684261206,
+          "slew_mae_ps": 0.24489581413217684
+        },
+        {
+          "level": 3,
+          "transitions": 896,
+          "arrival_mae_ps": 0.2829390874231284,
+          "slew_mae_ps": 0.3408498469169182
+        },
+        {
+          "level": 4,
+          "transitions": 954,
+          "arrival_mae_ps": 0.22985102963684506,
+          "slew_mae_ps": 0.3361647412557675
+        },
+        {
+          "level": 5,
+          "transitions": 964,
+          "arrival_mae_ps": 0.22485042775717362,
+          "slew_mae_ps": 0.6364844860544493
+        },
+        {
+          "level": 6,
+          "transitions": 796,
+          "arrival_mae_ps": 0.324474089107849,
+          "slew_mae_ps": 2.0388108481444656
+        },
+        {
+          "level": 7,
+          "transitions": 952,
+          "arrival_mae_ps": 0.44359176674366324,
+          "slew_mae_ps": 2.417484849909542
+        },
+        {
+          "level": 8,
+          "transitions": 1770,
+          "arrival_mae_ps": 0.5171954925626809,
+          "slew_mae_ps": 0.9319355191337847
+        },
+        {
+          "level": 9,
+          "transitions": 2626,
+          "arrival_mae_ps": 0.5530763482861799,
+          "slew_mae_ps": 0.515509556590776
+        },
+        {
+          "level": 10,
+          "transitions": 3506,
+          "arrival_mae_ps": 0.572941476132017,
+          "slew_mae_ps": 0.3754689509083535
+        },
+        {
+          "level": 11,
+          "transitions": 3966,
+          "arrival_mae_ps": 0.5843750319462395,
+          "slew_mae_ps": 0.24410070333036596
+        },
+        {
+          "level": 12,
+          "transitions": 3564,
+          "arrival_mae_ps": 0.5801579756277304,
+          "slew_mae_ps": 0.19829952634920606
+        },
+        {
+          "level": 13,
+          "transitions": 2802,
+          "arrival_mae_ps": 0.5757196070003059,
+          "slew_mae_ps": 0.1785176798574757
+        },
+        {
+          "level": 14,
+          "transitions": 1926,
+          "arrival_mae_ps": 0.5511128025005599,
+          "slew_mae_ps": 0.1843812241025301
+        },
+        {
+          "level": 15,
+          "transitions": 1198,
+          "arrival_mae_ps": 0.5653949700409087,
+          "slew_mae_ps": 0.19254516447391962
+        },
+        {
+          "level": 16,
+          "transitions": 706,
+          "arrival_mae_ps": 0.6090227628571061,
+          "slew_mae_ps": 0.19241206454994947
+        },
+        {
+          "level": 17,
+          "transitions": 380,
+          "arrival_mae_ps": 0.6069827100309304,
+          "slew_mae_ps": 0.18575130502486914
+        },
+        {
+          "level": 18,
+          "transitions": 170,
+          "arrival_mae_ps": 0.606923703864238,
+          "slew_mae_ps": 0.1987205607271765
+        },
+        {
+          "level": 19,
+          "transitions": 52,
+          "arrival_mae_ps": 0.725661892763415,
+          "slew_mae_ps": 0.21421844053602312
+        },
+        {
+          "level": 20,
+          "transitions": 6,
+          "arrival_mae_ps": 1.6074677250058802,
+          "slew_mae_ps": 0.12329889758657586
+        }
+      ],
+      "gradient": {
+        "logit": 1351,
+        "analytical": -0.2212342078160987,
+        "numerical": -0.22123420876596356,
+        "nonzero_logits": 7680
+      }
+    }
+  },
+  "TC": {
+    "max": {
+      "endpoints": 691,
+      "mae_ps": 2.7459532294619717,
+      "maximum_ps": 26.883566584975284,
+      "worst_endpoint": "sa13_sr[3]$_DFF_P_/D",
+      "opensta_ps": [
+        -282.91266551683236,
+        -44544.62412817328
+      ],
+      "predicted_ps": [
+        -281.3738022617844,
+        -43793.25903445092
+      ],
+      "levels": [
+        {
+          "level": 0,
+          "transitions": 1124,
+          "arrival_mae_ps": 0.08001452930913168,
+          "slew_mae_ps": 2.1367917834561223
+        },
+        {
+          "level": 1,
+          "transitions": 1770,
+          "arrival_mae_ps": 0.4157968322907745,
+          "slew_mae_ps": 0.49441632690012943
+        },
+        {
+          "level": 2,
+          "transitions": 964,
+          "arrival_mae_ps": 0.7421940362834494,
+          "slew_mae_ps": 0.41802130505878166
+        },
+        {
+          "level": 3,
+          "transitions": 896,
+          "arrival_mae_ps": 1.419337978888526,
+          "slew_mae_ps": 0.9888895762248021
+        },
+        {
+          "level": 4,
+          "transitions": 954,
+          "arrival_mae_ps": 1.7535321751454351,
+          "slew_mae_ps": 0.9410151206554218
+        },
+        {
+          "level": 5,
+          "transitions": 964,
+          "arrival_mae_ps": 2.027391604596286,
+          "slew_mae_ps": 1.332886192506468
+        },
+        {
+          "level": 6,
+          "transitions": 796,
+          "arrival_mae_ps": 2.637968201828045,
+          "slew_mae_ps": 3.437362352637684
+        },
+        {
+          "level": 7,
+          "transitions": 952,
+          "arrival_mae_ps": 5.46679683228737,
+          "slew_mae_ps": 4.346217977414359
+        },
+        {
+          "level": 8,
+          "transitions": 1770,
+          "arrival_mae_ps": 5.645317449089716,
+          "slew_mae_ps": 1.967341501312207
+        },
+        {
+          "level": 9,
+          "transitions": 2626,
+          "arrival_mae_ps": 4.252515215623367,
+          "slew_mae_ps": 1.352920415252093
+        },
+        {
+          "level": 10,
+          "transitions": 3506,
+          "arrival_mae_ps": 4.229583775748273,
+          "slew_mae_ps": 1.0002633993123256
+        },
+        {
+          "level": 11,
+          "transitions": 3966,
+          "arrival_mae_ps": 4.646065014368113,
+          "slew_mae_ps": 0.7486807692940427
+        },
+        {
+          "level": 12,
+          "transitions": 3564,
+          "arrival_mae_ps": 5.407720167034824,
+          "slew_mae_ps": 0.6488773110552732
+        },
+        {
+          "level": 13,
+          "transitions": 2802,
+          "arrival_mae_ps": 5.914202037377269,
+          "slew_mae_ps": 0.6474775620158604
+        },
+        {
+          "level": 14,
+          "transitions": 1926,
+          "arrival_mae_ps": 6.421016871500116,
+          "slew_mae_ps": 0.6619037130021815
+        },
+        {
+          "level": 15,
+          "transitions": 1198,
+          "arrival_mae_ps": 6.715274056214326,
+          "slew_mae_ps": 0.6554545784309181
+        },
+        {
+          "level": 16,
+          "transitions": 706,
+          "arrival_mae_ps": 7.121397463576889,
+          "slew_mae_ps": 0.5588279140164611
+        },
+        {
+          "level": 17,
+          "transitions": 380,
+          "arrival_mae_ps": 7.4898415320115515,
+          "slew_mae_ps": 0.5962506722164174
+        },
+        {
+          "level": 18,
+          "transitions": 170,
+          "arrival_mae_ps": 7.396644349191849,
+          "slew_mae_ps": 0.3759290160253515
+        },
+        {
+          "level": 19,
+          "transitions": 52,
+          "arrival_mae_ps": 8.17675628736666,
+          "slew_mae_ps": 0.25703824260115965
+        },
+        {
+          "level": 20,
+          "transitions": 6,
+          "arrival_mae_ps": 12.945102934276653,
+          "slew_mae_ps": 1.0566912281244882
+        }
+      ],
+      "gradient": {
+        "logit": 4345,
+        "analytical": 13.97955472167223,
+        "numerical": 13.979554641991854,
+        "nonzero_logits": 66213
+      }
+    },
+    "min": {
+      "endpoints": 691,
+      "mae_ps": 0.3260436374409163,
+      "maximum_ps": 4.294492107921442,
+      "worst_endpoint": "sa13_sr[0]$_DFF_P_/D",
+      "opensta_ps": [
+        -7.733605422721723,
+        -226.77237865309507
+      ],
+      "predicted_ps": [
+        -7.826071746621572,
+        -225.5185006100849
+      ],
+      "levels": [
+        {
+          "level": 0,
+          "transitions": 1124,
+          "arrival_mae_ps": 0.07745353049887645,
+          "slew_mae_ps": 1.8631309898780375
+        },
+        {
+          "level": 1,
+          "transitions": 1770,
+          "arrival_mae_ps": 0.2798420516541271,
+          "slew_mae_ps": 0.41999493603837385
+        },
+        {
+          "level": 2,
+          "transitions": 964,
+          "arrival_mae_ps": 0.29505051317654907,
+          "slew_mae_ps": 0.3327926145156102
+        },
+        {
+          "level": 3,
+          "transitions": 896,
+          "arrival_mae_ps": 0.32004678171138334,
+          "slew_mae_ps": 0.4310751491613044
+        },
+        {
+          "level": 4,
+          "transitions": 954,
+          "arrival_mae_ps": 0.255645820035831,
+          "slew_mae_ps": 0.42844978702474357
+        },
+        {
+          "level": 5,
+          "transitions": 964,
+          "arrival_mae_ps": 0.2536819472941978,
+          "slew_mae_ps": 0.77216794197583
+        },
+        {
+          "level": 6,
+          "transitions": 796,
+          "arrival_mae_ps": 0.3552922084174366,
+          "slew_mae_ps": 2.4543127901830806
+        },
+        {
+          "level": 7,
+          "transitions": 952,
+          "arrival_mae_ps": 0.5296234790782237,
+          "slew_mae_ps": 2.9416347580024986
+        },
+        {
+          "level": 8,
+          "transitions": 1770,
+          "arrival_mae_ps": 0.6614871130940909,
+          "slew_mae_ps": 1.150642149550648
+        },
+        {
+          "level": 9,
+          "transitions": 2626,
+          "arrival_mae_ps": 0.7313147529699424,
+          "slew_mae_ps": 0.6541437107885764
+        },
+        {
+          "level": 10,
+          "transitions": 3506,
+          "arrival_mae_ps": 0.747732185811364,
+          "slew_mae_ps": 0.47222136683304733
+        },
+        {
+          "level": 11,
+          "transitions": 3966,
+          "arrival_mae_ps": 0.7382278962768587,
+          "slew_mae_ps": 0.31563294648539914
+        },
+        {
+          "level": 12,
+          "transitions": 3564,
+          "arrival_mae_ps": 0.7089618137290444,
+          "slew_mae_ps": 0.26232840884532765
+        },
+        {
+          "level": 13,
+          "transitions": 2802,
+          "arrival_mae_ps": 0.6701547920257769,
+          "slew_mae_ps": 0.24129600774497806
+        },
+        {
+          "level": 14,
+          "transitions": 1926,
+          "arrival_mae_ps": 0.6245064276694448,
+          "slew_mae_ps": 0.25335355261338716
+        },
+        {
+          "level": 15,
+          "transitions": 1198,
+          "arrival_mae_ps": 0.5931119267053129,
+          "slew_mae_ps": 0.26024947956661665
+        },
+        {
+          "level": 16,
+          "transitions": 706,
+          "arrival_mae_ps": 0.5965612153064688,
+          "slew_mae_ps": 0.26377257929032805
+        },
+        {
+          "level": 17,
+          "transitions": 380,
+          "arrival_mae_ps": 0.5718115699744414,
+          "slew_mae_ps": 0.2509605544802097
+        },
+        {
+          "level": 18,
+          "transitions": 170,
+          "arrival_mae_ps": 0.5975122949284701,
+          "slew_mae_ps": 0.26181688346275245
+        },
+        {
+          "level": 19,
+          "transitions": 52,
+          "arrival_mae_ps": 0.5691657890387319,
+          "slew_mae_ps": 0.2755069203201774
+        },
+        {
+          "level": 20,
+          "transitions": 6,
+          "arrival_mae_ps": 1.2189986364789291,
+          "slew_mae_ps": 0.16471012271959395
+        }
+      ],
+      "gradient": {
+        "logit": 8959,
+        "analytical": -0.08199978875114056,
+        "numerical": -0.08199978864809054,
+        "nonzero_logits": 5568
+      }
+    }
+  },
+  "WC": {
+    "max": {
+      "endpoints": 691,
+      "mae_ps": 3.452282507120102,
+      "maximum_ps": 51.6628015908924,
+      "worst_endpoint": "sa10_sr[3]$_DFF_P_/D",
+      "opensta_ps": [
+        -444.28039025490307,
+        -65486.74519324394
+      ],
+      "predicted_ps": [
+        -439.90567506875294,
+        -64178.14165810513
+      ],
+      "levels": [
+        {
+          "level": 0,
+          "transitions": 1124,
+          "arrival_mae_ps": 0.08069320655492483,
+          "slew_mae_ps": 2.3648794230266423
+        },
+        {
+          "level": 1,
+          "transitions": 1770,
+          "arrival_mae_ps": 0.49436217377814057,
+          "slew_mae_ps": 0.6222759608365189
+        },
+        {
+          "level": 2,
+          "transitions": 964,
+          "arrival_mae_ps": 0.956111750781291,
+          "slew_mae_ps": 0.5439991720855294
+        },
+        {
+          "level": 3,
+          "transitions": 896,
+          "arrival_mae_ps": 1.570666806380156,
+          "slew_mae_ps": 1.2908687673049795
+        },
+        {
+          "level": 4,
+          "transitions": 954,
+          "arrival_mae_ps": 1.916264553857328,
+          "slew_mae_ps": 1.1824120264901865
+        },
+        {
+          "level": 5,
+          "transitions": 964,
+          "arrival_mae_ps": 2.111161437057449,
+          "slew_mae_ps": 1.550404280384574
+        },
+        {
+          "level": 6,
+          "transitions": 796,
+          "arrival_mae_ps": 2.9936103653103543,
+          "slew_mae_ps": 4.016843111795297
+        },
+        {
+          "level": 7,
+          "transitions": 952,
+          "arrival_mae_ps": 7.485084554940727,
+          "slew_mae_ps": 5.14808939440295
+        },
+        {
+          "level": 8,
+          "transitions": 1770,
+          "arrival_mae_ps": 7.7641278126633635,
+          "slew_mae_ps": 2.301880913795596
+        },
+        {
+          "level": 9,
+          "transitions": 2626,
+          "arrival_mae_ps": 5.7396053882304905,
+          "slew_mae_ps": 1.6055718541299042
+        },
+        {
+          "level": 10,
+          "transitions": 3506,
+          "arrival_mae_ps": 5.902042331702234,
+          "slew_mae_ps": 1.17974269733325
+        },
+        {
+          "level": 11,
+          "transitions": 3966,
+          "arrival_mae_ps": 6.784476548316708,
+          "slew_mae_ps": 0.8756543368671538
+        },
+        {
+          "level": 12,
+          "transitions": 3564,
+          "arrival_mae_ps": 8.051864852198156,
+          "slew_mae_ps": 0.7704927153999511
+        },
+        {
+          "level": 13,
+          "transitions": 2802,
+          "arrival_mae_ps": 8.888944641211507,
+          "slew_mae_ps": 0.785988375172383
+        },
+        {
+          "level": 14,
+          "transitions": 1926,
+          "arrival_mae_ps": 9.565688461527118,
+          "slew_mae_ps": 0.8032341997024184
+        },
+        {
+          "level": 15,
+          "transitions": 1198,
+          "arrival_mae_ps": 9.823493819666297,
+          "slew_mae_ps": 0.7759078326754498
+        },
+        {
+          "level": 16,
+          "transitions": 706,
+          "arrival_mae_ps": 10.468043964548864,
+          "slew_mae_ps": 0.6877936706639659
+        },
+        {
+          "level": 17,
+          "transitions": 380,
+          "arrival_mae_ps": 11.036631282735485,
+          "slew_mae_ps": 0.7664830828788055
+        },
+        {
+          "level": 18,
+          "transitions": 170,
+          "arrival_mae_ps": 10.498074776090869,
+          "slew_mae_ps": 0.5367184989758584
+        },
+        {
+          "level": 19,
+          "transitions": 52,
+          "arrival_mae_ps": 11.958123381302553,
+          "slew_mae_ps": 0.34376325337942154
+        },
+        {
+          "level": 20,
+          "transitions": 6,
+          "arrival_mae_ps": 19.900005643813397,
+          "slew_mae_ps": 1.3063156824943096
+        }
+      ],
+      "gradient": {
+        "logit": 4345,
+        "analytical": 13.937492822748482,
+        "numerical": 13.937492803961504,
+        "nonzero_logits": 66090
+      }
+    },
+    "min": {
+      "endpoints": 691,
+      "mae_ps": 0.39222350945680406,
+      "maximum_ps": 4.750316621902556,
+      "worst_endpoint": "u0.w[3][5]$_DFF_P_/D",
+      "opensta_ps": [
+        -3.8552216974352405,
+        -68.11397279538056
+      ],
+      "predicted_ps": [
+        -3.8375909326834154,
+        -66.53230041169608
+      ],
+      "levels": [
+        {
+          "level": 0,
+          "transitions": 1124,
+          "arrival_mae_ps": 0.08071673774780999,
+          "slew_mae_ps": 2.05478056671832
+        },
+        {
+          "level": 1,
+          "transitions": 1770,
+          "arrival_mae_ps": 0.32961286632660564,
+          "slew_mae_ps": 0.5165119873132314
+        },
+        {
+          "level": 2,
+          "transitions": 964,
+          "arrival_mae_ps": 0.3334060696981507,
+          "slew_mae_ps": 0.45446895160044115
+        },
+        {
+          "level": 3,
+          "transitions": 896,
+          "arrival_mae_ps": 0.3414902453017178,
+          "slew_mae_ps": 0.5660445877315452
+        },
+        {
+          "level": 4,
+          "transitions": 954,
+          "arrival_mae_ps": 0.2758746138441648,
+          "slew_mae_ps": 0.5797930267459398
+        },
+        {
+          "level": 5,
+          "transitions": 964,
+          "arrival_mae_ps": 0.27735816764104676,
+          "slew_mae_ps": 0.951957986825602
+        },
+        {
+          "level": 6,
+          "transitions": 796,
+          "arrival_mae_ps": 0.4002921943290876,
+          "slew_mae_ps": 2.873954187821121
+        },
+        {
+          "level": 7,
+          "transitions": 952,
+          "arrival_mae_ps": 0.6712974063171777,
+          "slew_mae_ps": 3.453881334098375
+        },
+        {
+          "level": 8,
+          "transitions": 1770,
+          "arrival_mae_ps": 0.8468718406026873,
+          "slew_mae_ps": 1.3539468656764915
+        },
+        {
+          "level": 9,
+          "transitions": 2626,
+          "arrival_mae_ps": 0.9631091537031361,
+          "slew_mae_ps": 0.8132641924163491
+        },
+        {
+          "level": 10,
+          "transitions": 3506,
+          "arrival_mae_ps": 0.9446821400169173,
+          "slew_mae_ps": 0.6058662711460409
+        },
+        {
+          "level": 11,
+          "transitions": 3966,
+          "arrival_mae_ps": 0.9163910555711793,
+          "slew_mae_ps": 0.44259240989353515
+        },
+        {
+          "level": 12,
+          "transitions": 3564,
+          "arrival_mae_ps": 0.8544275999173759,
+          "slew_mae_ps": 0.3932180377952197
+        },
+        {
+          "level": 13,
+          "transitions": 2802,
+          "arrival_mae_ps": 0.7873096501803466,
+          "slew_mae_ps": 0.383740154076802
+        },
+        {
+          "level": 14,
+          "transitions": 1926,
+          "arrival_mae_ps": 0.7067904928754014,
+          "slew_mae_ps": 0.40980516630345803
+        },
+        {
+          "level": 15,
+          "transitions": 1198,
+          "arrival_mae_ps": 0.6552710466636322,
+          "slew_mae_ps": 0.42193473636375334
+        },
+        {
+          "level": 16,
+          "transitions": 706,
+          "arrival_mae_ps": 0.5881440299127569,
+          "slew_mae_ps": 0.4273298820551124
+        },
+        {
+          "level": 17,
+          "transitions": 380,
+          "arrival_mae_ps": 0.6054478150833846,
+          "slew_mae_ps": 0.4072289457380528
+        },
+        {
+          "level": 18,
+          "transitions": 170,
+          "arrival_mae_ps": 0.6356648649089052,
+          "slew_mae_ps": 0.3981680387846625
+        },
+        {
+          "level": 19,
+          "transitions": 52,
+          "arrival_mae_ps": 0.8367353022568562,
+          "slew_mae_ps": 0.3530060134876931
+        },
+        {
+          "level": 20,
+          "transitions": 6,
+          "arrival_mae_ps": 0.7093418336680676,
+          "slew_mae_ps": 0.32291196549267526
+        }
+      ],
+      "gradient": {
+        "logit": 8167,
+        "analytical": -0.10304316424338822,
+        "numerical": -0.10304316404585734,
+        "nonzero_logits": 4056
+      }
+    }
+  }
+}

@@ -1,0 +1,4 @@
+design,scenario,corner,resizer,setup_wns_ns,setup_tns_ns,setup_violating_endpoints,hold_wns_ns,hold_tns_ns,hold_violating_endpoints,slew_violation_sum_ps,slew_violation_sum_ps_count,cap_violation_sum_ff,cap_violation_sum_ff_count,fanout_violation_sum,fanout_violation_sum_count,global_routing_overflow,max_global_routing_overflow,runtime_s,average_displacement_um,matched_logic_cells,moved_logic_cells,max_displacement_um,dynamic_power_w,leakage_power_w,area_um2
+halfadder,halfadder,BC,0,0.0,0.0,0,-0.03993080881916072,-0.1388337228510354,6,0,0,0,0,0,0,0.0,0.0,26.503999999999998,0.0,2,0,0.0,0.000206,1.56e-09,1.72044
+halfadder,halfadder,TC,0,0.0,0.0,0,-0.05088931379976867,-0.10146564878875101,2,0,0,0,0,0,0,0.0,0.0,26.503999999999998,0.0,2,0,0.0,0.00015879999999999998,2.52e-09,1.72044
+halfadder,halfadder,WC,0,0.0,0.0,0,-0.06743743090921629,-0.13437298549814536,2,0,0,0,0,0,0,0.0,0.0,26.503999999999998,0.0,2,0,0.0,0.0001244,3e-08,1.72044

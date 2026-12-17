@@ -1,0 +1,10 @@
+{
+  "instances": 15990,
+  "nets": 15846,
+  "registers": 562,
+  "clock_drivers": 41,
+  "logic": 14707,
+  "levels": 20,
+  "resizable": 14430,
+  "choices": 72105
+}

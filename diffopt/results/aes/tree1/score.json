@@ -1,0 +1,193 @@
+{
+  "score": 1.0097118836845387,
+  "higher_is_better": true,
+  "status": "provisional",
+  "components": {
+    "ppa": 0.9775688836134012,
+    "hold_penalty": 0.0,
+    "erc_penalty": -0.033333312034832266,
+    "runtime_penalty": 0.0,
+    "displacement_penalty": 0.00119031196369478,
+    "overflow_penalty": 0.0
+  },
+  "scenarios": {
+    "BC": {
+      "mode": "functional",
+      "weight": 0.3333333333333333,
+      "hold_weight": 0.3333333333333333,
+      "weighted_terms": {
+        "hold_tns": 0.0,
+        "hold_wns": 0.0,
+        "setup_tns": 0.6041887488995505,
+        "setup_wns": 0.417089860573735,
+        "dynamic_power": -0.0001600000000000046,
+        "leakage_power": 0.011316872427983543,
+        "slew": 0.0,
+        "cap": 0.0,
+        "fanout": 0.0
+      }
+    },
+    "TC": {
+      "mode": "functional",
+      "weight": 0.3333333333333333,
+      "hold_weight": 0.3333333333333333,
+      "weighted_terms": {
+        "hold_tns": 0.0,
+        "hold_wns": 0.0,
+        "setup_tns": 0.5673905073859269,
+        "setup_wns": 0.380025487269072,
+        "dynamic_power": -0.0007522837184309578,
+        "leakage_power": 0.011140583554376658,
+        "slew": 0.0,
+        "cap": 0.0,
+        "fanout": 0.0
+      }
+    },
+    "WC": {
+      "mode": "functional",
+      "weight": 0.3333333333333333,
+      "hold_weight": 0.3333333333333333,
+      "weighted_terms": {
+        "hold_tns": 0.0,
+        "hold_wns": 0.0,
+        "setup_tns": 0.545112220848584,
+        "setup_wns": 0.3874916823844283,
+        "dynamic_power": 0.0005802707930367494,
+        "leakage_power": 0.009282700421940926,
+        "slew": -0.0999999361044968,
+        "cap": 0.0,
+        "fanout": 0.0
+      }
+    }
+  },
+  "config": {
+    "status": "provisional",
+    "weights": {
+      "setup_tns": 1.0,
+      "setup_wns": 1.0,
+      "dynamic_power": 0.05,
+      "leakage_power": 0.05,
+      "hold_tns": 1.0,
+      "hold_wns": 1.0,
+      "slew": 0.1,
+      "cap": 0.1,
+      "fanout": 0.1,
+      "tool_runtime": 0.05,
+      "flow_runtime": 0.05,
+      "displacement": 0.05,
+      "max_overflow": 1.0,
+      "total_overflow": 1.0
+    },
+    "scenarios": {
+      "BC": {
+        "mode": "functional",
+        "weight": 0.3333333333333333,
+        "hold_weight": 0.3333333333333333,
+        "hold_tns_tolerance_ns": 1.0,
+        "hold_wns_tolerance_ns": 0.01
+      },
+      "TC": {
+        "mode": "functional",
+        "weight": 0.3333333333333333,
+        "hold_weight": 0.3333333333333333,
+        "hold_tns_tolerance_ns": 1.0,
+        "hold_wns_tolerance_ns": 0.01
+      },
+      "WC": {
+        "mode": "functional",
+        "weight": 0.3333333333333333,
+        "hold_weight": 0.3333333333333333,
+        "hold_tns_tolerance_ns": 1.0,
+        "hold_wns_tolerance_ns": 0.01
+      }
+    },
+    "scan_scenarios": {
+      "BC": {
+        "mode": "functional",
+        "weight": 0.3333333333333333,
+        "hold_weight": 0.16666666666666666,
+        "hold_tns_tolerance_ns": 1.0,
+        "hold_wns_tolerance_ns": 0.01
+      },
+      "TC": {
+        "mode": "functional",
+        "weight": 0.3333333333333333,
+        "hold_weight": 0.16666666666666666,
+        "hold_tns_tolerance_ns": 1.0,
+        "hold_wns_tolerance_ns": 0.01
+      },
+      "WC": {
+        "mode": "functional",
+        "weight": 0.3333333333333333,
+        "hold_weight": 0.16666666666666666,
+        "hold_tns_tolerance_ns": 1.0,
+        "hold_wns_tolerance_ns": 0.01
+      },
+      "BC_test": {
+        "mode": "scan test",
+        "weight": 0.0,
+        "hold_weight": 0.16666666666666666,
+        "hold_tns_tolerance_ns": 1.0,
+        "hold_wns_tolerance_ns": 0.01
+      },
+      "TC_test": {
+        "mode": "scan test",
+        "weight": 0.0,
+        "hold_weight": 0.16666666666666666,
+        "hold_tns_tolerance_ns": 1.0,
+        "hold_wns_tolerance_ns": 0.01
+      },
+      "WC_test": {
+        "mode": "scan test",
+        "weight": 0.0,
+        "hold_weight": 0.16666666666666666,
+        "hold_tns_tolerance_ns": 1.0,
+        "hold_wns_tolerance_ns": 0.01
+      }
+    },
+    "epsilon": {
+      "time_ns": 1e-06,
+      "slew_ps": 0.001,
+      "cap_ff": 1e-06,
+      "fanout": 1e-06,
+      "displacement_um": 1e-06,
+      "overflow": 1e-06
+    },
+    "overflow_thresholds": {
+      "max": 0.0,
+      "total": 0.0
+    }
+  },
+  "runtimes": {
+    "tool_s": 83.357,
+    "flow_s": 255.52334449253976,
+    "reference_tool_s": 83.357,
+    "reference_flow_s": 255.52334449253976
+  },
+  "eligibility": "unverified_dummy",
+  "note": "Numerical Section 3.3.1 score only; mandatory legality checks and ranking remain separate.",
+  "design": "aes",
+  "configuration": "aes_p55_h55",
+  "inputs": {
+    "baseline": {
+      "path": "evaluator/reference_results/aes/baseline.csv",
+      "sha256": "e83877ebfc26a333bd789bc525eb895960d0750557ac5a3600e1ebbf08820a5f"
+    },
+    "candidate": {
+      "path": "runs/diffopt/tree1_eval/summary.csv",
+      "sha256": "c30adcd97d8396307464073bfb7f40181f80a557387bbfaf9e846e91e7dd696d"
+    },
+    "reference": {
+      "path": "evaluator/reference_results/aes/resizer.csv",
+      "sha256": "a27af935a6babd1547b3ccc6d2716d7f8005bff5a5494060efc4e87d850bd75b"
+    },
+    "config": {
+      "path": "evaluator/config/scoring_config.json",
+      "sha256": "c445b1d13acd3f0140c1652686e8f99b30c1da0ffd06a7ab29963a11e4ca4d41"
+    },
+    "runtimes": {
+      "path": "runs/diffopt/zero_penalty.json",
+      "sha256": "c009f8014ba6c565d9573d81d20bcb747507002f2011264e2685ea0aa676ddba"
+    }
+  }
+}

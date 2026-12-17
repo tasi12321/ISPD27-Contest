@@ -1,0 +1,200 @@
+{
+  "predicted_wns_tns_ps": {
+    "BC": {
+      "max": {
+        "initial": [
+          -197.20704464490152,
+          -32524.22279793644
+        ],
+        "candidate": [
+          -186.0999362644167,
+          -28726.811778212104
+        ]
+      },
+      "min": {
+        "initial": [
+          -18.688379169203962,
+          -1434.4741471175812
+        ],
+        "candidate": [
+          -18.688379169203962,
+          -1433.742608522891
+        ]
+      }
+    },
+    "TC": {
+      "max": {
+        "initial": [
+          -281.3738022617844,
+          -43793.25903445092
+        ],
+        "candidate": [
+          -256.7946897030085,
+          -37538.516937728666
+        ]
+      },
+      "min": {
+        "initial": [
+          -7.826071746621572,
+          -225.5185006100849
+        ],
+        "candidate": [
+          -7.826071746621572,
+          -93.81938580998653
+        ]
+      }
+    },
+    "WC": {
+      "max": {
+        "initial": [
+          -439.90567506875294,
+          -64178.14165810513
+        ],
+        "candidate": [
+          -383.2771879964859,
+          -54696.837551816396
+        ]
+      },
+      "min": {
+        "initial": [
+          -3.8375909326834154,
+          -66.53230041169608
+        ],
+        "candidate": [
+          0.0,
+          0.0
+        ]
+      }
+    }
+  },
+  "changes": {
+    "place4240": "BUFx2_ASAP7_75t_SL",
+    "place4241": "BUFx5_ASAP7_75t_SL",
+    "place4242": "BUFx2_ASAP7_75t_SL",
+    "place4239": "BUFx2_ASAP7_75t_SL",
+    "input129": "BUFx2_ASAP7_75t_SL",
+    "place4237": "BUFx2_ASAP7_75t_SL",
+    "place4243": "BUFx3_ASAP7_75t_SL",
+    "place4238": "BUFx2_ASAP7_75t_SL",
+    "place4226": "BUFx6f_ASAP7_75t_SL",
+    "place4227": "BUFx6f_ASAP7_75t_SL",
+    "place4244": "BUFx3_ASAP7_75t_SL",
+    "_25470_": "OAI21x1_ASAP7_75t_SL",
+    "place4225": "BUFx5_ASAP7_75t_SL",
+    "_29678_": "AO21x1_ASAP7_75t_SL",
+    "input99": "BUFx2_ASAP7_75t_R",
+    "_24659_": "NOR2x1_ASAP7_75t_SL",
+    "_20338_": "NOR2x1_ASAP7_75t_SL",
+    "place4224": "BUFx6f_ASAP7_75t_SL",
+    "input94": "BUFx2_ASAP7_75t_R",
+    "input111": "BUFx2_ASAP7_75t_R",
+    "input88": "BUFx2_ASAP7_75t_R",
+    "input17": "BUFx2_ASAP7_75t_R",
+    "input178": "BUFx2_ASAP7_75t_R",
+    "input107": "BUFx2_ASAP7_75t_R",
+    "input113": "BUFx2_ASAP7_75t_R",
+    "input254": "BUFx2_ASAP7_75t_R",
+    "input144": "BUFx2_ASAP7_75t_R",
+    "input108": "BUFx2_ASAP7_75t_R",
+    "input138": "BUFx2_ASAP7_75t_R",
+    "input105": "BUFx2_ASAP7_75t_R",
+    "input223": "BUFx2_ASAP7_75t_R",
+    "input201": "BUFx2_ASAP7_75t_R",
+    "input104": "BUFx2_ASAP7_75t_R",
+    "input167": "BUFx2_ASAP7_75t_R",
+    "input166": "BUFx2_ASAP7_75t_R",
+    "input165": "BUFx2_ASAP7_75t_R",
+    "_21972_": "INVx1_ASAP7_75t_SL",
+    "input183": "BUFx2_ASAP7_75t_R",
+    "input164": "BUFx2_ASAP7_75t_R",
+    "input199": "BUFx2_ASAP7_75t_R",
+    "input110": "BUFx2_ASAP7_75t_R",
+    "input163": "BUFx2_ASAP7_75t_R",
+    "input232": "BUFx2_ASAP7_75t_R",
+    "input206": "BUFx2_ASAP7_75t_R",
+    "input122": "BUFx2_ASAP7_75t_R",
+    "input168": "BUFx2_ASAP7_75t_R",
+    "input112": "BUFx2_ASAP7_75t_R",
+    "input170": "BUFx2_ASAP7_75t_R",
+    "input103": "BUFx2_ASAP7_75t_R",
+    "input174": "BUFx2_ASAP7_75t_R",
+    "input173": "BUFx2_ASAP7_75t_R",
+    "input109": "BUFx2_ASAP7_75t_R",
+    "input215": "BUFx2_ASAP7_75t_R",
+    "input142": "BUFx2_ASAP7_75t_R",
+    "input171": "BUFx2_ASAP7_75t_R",
+    "input133": "BUFx2_ASAP7_75t_R",
+    "input172": "BUFx2_ASAP7_75t_R",
+    "input114": "BUFx2_ASAP7_75t_R",
+    "input169": "BUFx2_ASAP7_75t_R",
+    "input182": "BUFx2_ASAP7_75t_R",
+    "input209": "BUFx2_ASAP7_75t_R",
+    "input197": "BUFx2_ASAP7_75t_R",
+    "input255": "BUFx2_ASAP7_75t_R",
+    "_20404_": "INVx1_ASAP7_75t_SL",
+    "_16122_": "INVx1_ASAP7_75t_SL",
+    "place3947": "BUFx2_ASAP7_75t_SL",
+    "_18905_": "AOI21x1_ASAP7_75t_SL",
+    "_16076_": "AO21x1_ASAP7_75t_SL",
+    "_24738_": "INVx1_ASAP7_75t_SL",
+    "_18365_": "INVx1_ASAP7_75t_SL",
+    "_21973_": "OAI21x1_ASAP7_75t_SL",
+    "_20445_": "AOI21x1_ASAP7_75t_SL",
+    "_28358_": "INVx1_ASAP7_75t_SL",
+    "_18998_": "INVx1_ASAP7_75t_SL",
+    "_24672_": "INVx1_ASAP7_75t_SL",
+    "_20339_": "INVx1_ASAP7_75t_SL",
+    "_25345_": "XOR2x2_ASAP7_75t_SL",
+    "place4164": "BUFx2_ASAP7_75t_SL",
+    "_21076_": "INVx1_ASAP7_75t_SL",
+    "_21220_": "AO21x1_ASAP7_75t_SL",
+    "_17731_": "XOR2x2_ASAP7_75t_SL",
+    "_23354_": "INVx1_ASAP7_75t_SL",
+    "_19076_": "OAI21x1_ASAP7_75t_SL",
+    "_23924_": "XNOR2x2_ASAP7_75t_SL",
+    "place4054": "BUFx2_ASAP7_75t_SL",
+    "place4223": "BUFx2_ASAP7_75t_SL",
+    "_29595_": "INVx1_ASAP7_75t_SL",
+    "_16073_": "XNOR2x2_ASAP7_75t_SL",
+    "_19641_": "NOR2x1_ASAP7_75t_SL",
+    "place3954": "BUFx2_ASAP7_75t_SL",
+    "place4051": "BUFx2_ASAP7_75t_SL",
+    "_17109_": "NOR2x1_ASAP7_75t_SL",
+    "_28969_": "AOI21x1_ASAP7_75t_SL",
+    "_28359_": "OAI21x1_ASAP7_75t_SL",
+    "_28243_": "INVx1_ASAP7_75t_SL",
+    "_28863_": "OAI21x1_ASAP7_75t_SL",
+    "_23189_": "NOR2x1_ASAP7_75t_SL",
+    "_22590_": "INVx1_ASAP7_75t_SL",
+    "place4203": "BUFx2_ASAP7_75t_SL",
+    "_26967_": "INVx1_ASAP7_75t_SL",
+    "_26968_": "OAI21x1_ASAP7_75t_SL",
+    "_24776_": "OAI21x1_ASAP7_75t_SL",
+    "_21388_": "INVx1_ASAP7_75t_SL",
+    "_22591_": "OAI21x1_ASAP7_75t_SL",
+    "place3959": "BUFx2_ASAP7_75t_SL",
+    "_24905_": "INVx1_ASAP7_75t_SL",
+    "_26754_": "NOR2x1_ASAP7_75t_SL",
+    "_24767_": "NAND3x1_ASAP7_75t_SL",
+    "place4229": "BUFx6f_ASAP7_75t_SL",
+    "_19809_": "INVx1_ASAP7_75t_SL",
+    "_22580_": "OAI21x1_ASAP7_75t_SL",
+    "_26969_": "INVx1_ASAP7_75t_SL",
+    "_23190_": "INVx1_ASAP7_75t_SL",
+    "_23355_": "OAI21x1_ASAP7_75t_SL",
+    "place4166": "BUFx2_ASAP7_75t_SL",
+    "_21015_": "XOR2x2_ASAP7_75t_SL",
+    "_25350_": "AOI21x1_ASAP7_75t_SL",
+    "place4232": "BUFx2_ASAP7_75t_SL",
+    "_21724_": "OAI21x1_ASAP7_75t_SL",
+    "place4017": "BUFx2_ASAP7_75t_SL",
+    "_17786_": "INVx1_ASAP7_75t_SL",
+    "_22592_": "NOR2x1_ASAP7_75t_SL",
+    "_22579_": "INVx1_ASAP7_75t_SL",
+    "_17089_": "OAI21x1_ASAP7_75t_SL",
+    "_28118_": "XNOR2x2_ASAP7_75t_SL",
+    "place4222": "BUFx2_ASAP7_75t_SL",
+    "_21974_": "OA21x2_ASAP7_75t_SL",
+    "_25395_": "OAI21x1_ASAP7_75t_SL"
+  }
+}

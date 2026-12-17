@@ -1,0 +1,11 @@
+{
+  "instances": 367286,
+  "nets": 364279,
+  "registers": 40906,
+  "clock_drivers": 3515,
+  "logic": 292061,
+  "levels": 41,
+  "resizable": 285938,
+  "choices": 2011212,
+  "macros": 55
+}

@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "tool_s": 18.886052654999958,
+  "flow_s": 85.08855733199994,
+  "limit_seconds": 25200,
+  "input_sha256": {
+    "INPUT_DEF": "5fadd9c690761d1274ca4d045631a7a592ccae72bccca1bf334066bf96162254",
+    "INPUT_VERILOG": "afb0e3143b05d0b42945b82d32f3ab95f648a0000f0defcc143bbd2fb5eb93d5"
+  }
+}

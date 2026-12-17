@@ -1,0 +1,5 @@
+# Preserve the exact evaluator bytes referenced by legality.json and score.json.
+*/*/summary.csv -text whitespace=cr-at-eol
+*/*/runtime_validation.json -text
+*/*/runtimes.json -text
+aes/zero_penalty.json -text
